@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Fatoma ❤️</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff5f8f,#ff9aa2,#ffdde1);
+font-family:Arial;
+overflow:hidden;
+}
+
+/* قلوب الخلفية */
+.bg-heart{
+position:absolute;
+font-size:200px;
+opacity:0.08;
+}
+
+.bg1{top:10%;left:10%;}
+.bg2{bottom:10%;right:10%;}
+.bg3{top:50%;left:40%;font-size:280px;}
+
+/* الكارت */
+.card{
+background:white;
+padding:40px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+z-index:2;
+max-width:500px;
+}
+
+/* القلب الكبير */
+.bigheart{
+font-size:70px;
+animation:beat 1s infinite;
+}
+
+@keyframes beat{
+0%{transform:scale(1);}
+50%{transform:scale(1.25);}
+100%{transform:scale(1);}
+}
+
+h1{
+color:#ff4d6d;
+font-size:34px;
+}
+
+p{
+font-size:22px;
+color:#444;
+}
+
+/* القلوب اللي بتنزل */
+
+.heart{
+position:absolute;
+font-size:35px;
+animation:fall 6s linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-10vh);
+opacity:1;
+}
+100%{
+transform:translateY(100vh);
+opacity:0;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg-heart bg1">❤️</div>
+<div class="bg-heart bg2">❤️</div>
+<div class="bg-heart bg3">❤️</div>
+
+<div class="card">
+
+<div class="bigheart">❤️</div>
+
+<h1>For Fatoma ❤️</h1>
+
+<p>I love you Fatoma very much</p>
+<p>You are my world 🌍 ♥</p>
+
+</div>
+
+<script>
+
+/* القلوب اللي بتنزل */
+
+function createHeart(){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+document.body.appendChild(heart);
+
+setTimeout(function(){
+heart.remove();
+},6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
